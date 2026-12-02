@@ -2201,6 +2201,109 @@
    "thumbs": {
     "アプリ": "thumbs/tabememo.jpg"
    }
+  },
+  {
+   "id": 143,
+   "title": "JPN47",
+   "scope": [
+    "サイト"
+   ],
+   "ai": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "desc": "47都道府県の「食・買・遊」をまとめるインバウンド向けポータル。全県に現代アニメ風の県キャラとSDちびキャラを用意し、日本地図から辿れる。",
+   "url": "",
+   "thumb": "thumbs/jpn47.jpg",
+   "short": "JPN47",
+   "thumbs": {
+    "サイト": "thumbs/jpn47.jpg"
+   }
+  },
+  {
+   "id": 144,
+   "title": "俺すたぐらむ",
+   "scope": [
+    "サービス"
+   ],
+   "ai": [
+    "Claude"
+   ],
+   "desc": "自分の写真をInstagram風のUIで振り返る写真日記。111日・6,614枚・移動4,917kmを自動集計。ロゴもAIと制作。",
+   "url": "",
+   "thumb": "thumbs/orestagram.jpg",
+   "short": "俺すたぐらむ",
+   "thumbs": {
+    "サービス": "thumbs/orestagram.jpg"
+   }
+  },
+  {
+   "id": 145,
+   "title": "つあろぐ",
+   "scope": [
+    "ページ"
+   ],
+   "ai": [
+    "Claude"
+   ],
+   "desc": "ツアーの録音を文字起こしし、ゲスト単位で束ねる読み物アーカイブ「ゲスト帳」。目次とハイライトを自動生成する。",
+   "url": "https://yukitchy.github.io/hiroshima-tsuarogu-preview/",
+   "thumb": "thumbs/tsuarogu.jpg",
+   "short": "つあろぐ",
+   "thumbs": {
+    "ページ": "thumbs/tsuarogu.jpg"
+   }
+  },
+  {
+   "id": 146,
+   "title": "食べメモ ロゴ",
+   "scope": [
+    "ロゴ"
+   ],
+   "ai": [
+    "Claude"
+   ],
+   "desc": "カロリー日記アプリ「食べメモ」のロゴ。アプリの白系パレット（地#FAF7F1・差し色#DE5A28）に合わせて配色した最終版。",
+   "url": "https://yukitchy.github.io/booking-trends-board/tabememo/",
+   "thumb": "thumbs/tabememo-logo.jpg",
+   "short": "食べメモ ロゴ",
+   "thumbs": {
+    "ロゴ": "thumbs/tabememo-logo.jpg"
+   }
+  },
+  {
+   "id": 147,
+   "title": "Moonlightフォーク",
+   "scope": [
+    "アプリ"
+   ],
+   "ai": [
+    "Claude"
+   ],
+   "desc": "iPad mini＋ゲームコントローラーでMacを遠隔操作する自作Moonlight。LBラジアルホイール（起動・定型文）、音声入力キー、精密スティックを追加。",
+   "url": "",
+   "thumb": "thumbs/moonlight-fork.jpg",
+   "short": "Moonlightフォーク",
+   "thumbs": {
+    "アプリ": "thumbs/moonlight-fork.jpg"
+   }
+  },
+  {
+   "id": 148,
+   "title": "Thrift Map",
+   "scope": [
+    "ページ"
+   ],
+   "ai": [
+    "Claude"
+   ],
+   "desc": "古着屋を地図とカードで紹介するマップ。eatmapの構造（エリア切替スイッチャーと写真ピン地図）を踏襲して作った。",
+   "url": "https://yukitchy.github.io/booking-trends-board/thrift-map/",
+   "thumb": "thumbs/thrift-map.jpg",
+   "short": "Thrift Map",
+   "thumbs": {
+    "ページ": "thumbs/thrift-map.jpg"
+   }
   }
  ]
 }
