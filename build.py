@@ -43,7 +43,7 @@ STD='''<div class="wrap">
 {contact}
 {foot}
 </div>'''
-ROW='window.T={card:(it,i)=>`<li class="card${i===0?" first":""}"><span class="tl">${thumb(it)}</span><div class="b">${link(it,esc(it.title),"t")}<p class="d">${esc(it.desc)}</p>${tags(it)}</div></li>`};'
+ROW='window.T={card:(it,i)=>`<li class="card${i===0?" first":""}"><span class="tl">${thumb(it)}</span><div class="b">${link(it,esc(it.title),"t")}<p class="d">${esc(it.desc)}</p>${tags(it)}${dateHtml(it)}</div></li>`};'
 TINY='.card .ph{padding:2px}.card .ph span{display:none}.card .ph small{font-size:0;right:2px;bottom:2px;padding:0 3px}.card .ph small::after{content:"仮";font-size:10px}'
 V={}
 # ---------- v1 コンパクト・リスト（基準案）
@@ -56,7 +56,7 @@ V1CSS='''
 V["v1"]=dict(feat="タダヨミv3の文法そのままの行リスト（基準案）",s=32,body=STD,js=ROW,css=V1CSS)
 # ---------- v2 コンパクト＋グリッド寄り
 V["v2"]=dict(feat="サムネ少し大きめの2列。行リストとグリッドの中間",s=32,body=STD,
-js='window.T={card:it=>`<li class="card"><span class="tl">${thumb(it)}</span>${link(it,esc(it.title),"t")}${tags(it)}</li>`};',css='''
+js='window.T={card:it=>`<li class="card"><span class="tl">${thumb(it)}</span>${link(it,esc(it.title),"t")}${tags(it)}${dateHtml(it)}</li>`};',css='''
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px;padding:8px 10px}
 @media(min-width:600px){.list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .card{min-width:0}
@@ -68,7 +68,7 @@ js='window.T={card:it=>`<li class="card"><span class="tl">${thumb(it)}</span>${l
 # ---------- v3 超コンパクト
 V["v3"]=dict(feat="密度最大。最小サムネで10作品がほぼ1画面に入る",s=28,
 body=STD.replace('<p class="proto">{note}</p>','<p class="who"><span>AIで作ったロゴ・ページ・アプリ</span>{note}</p>'),
-js='window.T={card:it=>`<li class="card"><span class="tl">${thumb(it)}</span><div class="b">${link(it,esc(it.title),"t")}${tags(it)}</div></li>`};',css='''
+js='window.T={card:it=>`<li class="card"><span class="tl">${thumb(it)}</span><div class="b">${link(it,esc(it.title),"t")}${tags(it)}${dateHtml(it)}</div></li>`};',css='''
 header{height:44px}
 .who{display:flex;align-items:center;gap:8px;padding:3px 10px;font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden}
 .who .note{font-size:11px;padding:0 4px;margin-left:auto}

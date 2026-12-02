@@ -13,6 +13,7 @@ const lsrc=it=>src(it)||Object.values(it.thumbs||{}).find(Boolean);
 const thumb=(it,s=lsrc(it))=>s?`<img class="th" src="${esc(s)}" alt="${esc(it.title)}の${APP.cat==="ロゴ"?"ロゴ":"画面"}" loading="lazy" width="800" height="500">`:`<div class="th ph"><span>${esc(it.short||it.title)}</span><small>仮サムネ</small></div>`;
 const link=(it,inner,cls="")=>it.url?`<a class="${cls}" href="${esc(it.url)}" target="_blank" rel="noopener">${inner}</a>`:`<span class="${cls}">${inner}</span>`;
 const $=id=>document.getElementById(id);
+const dateHtml=it=>it.date?`<p style="font-size:11px;color:#97889f;margin-top:3px">${it.date.replaceAll("-","/")}</p>`:"";
 const APP=window.APP={items:[],cat:""};
 APP.render=()=>{
   const list=APP.items.filter(it=>!APP.cat||it.scope.includes(APP.cat));
@@ -62,7 +63,7 @@ fetch("data.json").then(r=>r.json()).then(d=>{
   const p=d.profile;
   for(const[k,v]of[["pName",p.name],["pRole",p.role],["pBio",p.bio],["pNote",p.contactNote]])if($(k))$(k).textContent=v;
   if($("pContact"))$("pContact").textContent=p.contactLabel;
-  APP.items=d.items;APP.render();
+  APP.items=d.items;APP.items.sort((x,y)=>(y.date||"").localeCompare(x.date||"")||y.id-x.id);APP.render();
 });
 // 仕事の相談：ヘッダー .cta とプロフィール #pContact の両方でモーダルを開く。×・背景タップ・ESC（dialog標準）で閉じる。本文タップでは閉じない
 const MAIL="japantour@muse.ai",FORM="https://docs.google.com/forms/d/e/1FAIpQLScUAsRq5ExFKlfU7qa3hRLjSBkEPVIRfvZ89BDcUkBsQ1rokQ/viewform";

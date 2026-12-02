@@ -23,7 +23,8 @@
    "short": "Anime Sensei",
    "thumbs": {
     "ロゴ": "thumbs/logo-anime.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 2,
@@ -39,7 +40,8 @@
    "thumb": "thumbs/akiba.jpg",
    "thumbs": {
     "ページ": "thumbs/akiba.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 3,
@@ -55,7 +57,8 @@
    "thumb": "",
    "thumbs": {
     "ロゴ": "thumbs/logo-keiri.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 64,
@@ -71,7 +74,8 @@
    "thumb": "thumbs/keiri.jpg",
    "thumbs": {
     "ページ": "thumbs/keiri.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 4,
@@ -87,7 +91,8 @@
    "thumb": "",
    "thumbs": {
     "ロゴ": "thumbs/logo-tadayomi.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 65,
@@ -103,7 +108,8 @@
    "thumb": "thumbs/tadayomi.jpg",
    "thumbs": {
     "ページ": "thumbs/tadayomi.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 140,
@@ -120,7 +126,8 @@
    "short": "ワイスピ",
    "thumbs": {
     "ロゴ": "thumbs/logo-wispi.png"
-   }
+   },
+   "date": "2026-11-23"
   },
   {
    "id": 141,
@@ -137,7 +144,8 @@
    "short": "ワイスピ",
    "thumbs": {
     "ページ": "thumbs/wispi.jpg"
-   }
+   },
+   "date": "2026-11-23"
   },
   {
    "id": 5,
@@ -154,7 +162,8 @@
    "short": "だんどりー",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 6,
@@ -171,7 +180,8 @@
    "short": "コースページ",
    "thumbs": {
     "ページ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 7,
@@ -187,7 +197,8 @@
    "thumb": "thumbs/yuri.jpg",
    "thumbs": {
     "ページ": "thumbs/yuri.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 8,
@@ -203,7 +214,8 @@
    "thumb": "thumbs/receipt.jpg",
    "thumbs": {
     "アプリ": "thumbs/receipt.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 9,
@@ -219,7 +231,8 @@
    "thumb": "thumbs/ledger.jpg",
    "thumbs": {
     "アプリ": "thumbs/ledger.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 10,
@@ -236,7 +249,8 @@
    "short": "SOTA'S GYM",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 11,
@@ -251,7 +265,8 @@
    "short": "Dokkai Dojo",
    "thumbs": {
     "ページ": "thumbs/dokkai-dojo.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 12,
@@ -266,7 +281,8 @@
    "short": "Kanji Dojo",
    "thumbs": {
     "ページ": "thumbs/kanji-dojo.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 13,
@@ -281,7 +297,8 @@
    "short": "First Quest",
    "thumbs": {
     "ページ": "thumbs/first-quest.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 14,
@@ -296,7 +313,8 @@
    "short": "北斗日本語",
    "thumbs": {
     "ページ": "thumbs/hokuto-nihongo.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 15,
@@ -311,7 +329,8 @@
    "short": "AI相棒診断",
    "thumbs": {
     "ページ": "thumbs/ai-party-shindan.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 16,
@@ -326,7 +345,8 @@
    "short": "EAT MAP",
    "thumbs": {
     "ページ": "thumbs/where-to-eat.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 17,
@@ -341,7 +361,8 @@
    "short": "OshiGuide",
    "thumbs": {
     "ページ": "thumbs/oshi-guide.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 18,
@@ -356,7 +377,8 @@
    "short": "パトリック式",
    "thumbs": {
     "ページ": "thumbs/patrick-tokyo-day.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 19,
@@ -371,7 +393,8 @@
    "short": "ZOZO座席ガイド",
    "thumbs": {
     "ページ": "thumbs/zozo-seat-guide.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 20,
@@ -386,7 +409,8 @@
    "short": "KAPITALマップ",
    "thumbs": {
     "ページ": "thumbs/kapital-map.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 21,
@@ -401,7 +425,8 @@
    "short": "ユリア式",
    "thumbs": {
     "ページ": "thumbs/akiba-anime-day-kids.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 22,
@@ -416,7 +441,8 @@
    "short": "神楽坂・池袋",
    "thumbs": {
     "ページ": "thumbs/kagurazaka-ikebukuro-dec10.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 23,
@@ -431,7 +457,8 @@
    "short": "夜アキバ",
    "thumbs": {
     "ページ": "thumbs/akiba-evening-walk.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 24,
@@ -446,7 +473,8 @@
    "short": "大阪ガイド",
    "thumbs": {
     "ページ": "thumbs/osaka-guide-shaun.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 25,
@@ -461,7 +489,8 @@
    "short": "そば散策",
    "thumbs": {
     "ページ": "thumbs/nihonbashi-ginza-soba.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 26,
@@ -476,7 +505,8 @@
    "short": "番組表",
    "thumbs": {
     "ページ": "thumbs/podcast-program.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 27,
@@ -491,7 +521,8 @@
    "short": "体験ラジオ診断",
    "thumbs": {
     "ページ": "thumbs/taiken-shindan.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 28,
@@ -506,7 +537,8 @@
    "short": "ホームページ",
    "thumbs": {
     "ページ": "thumbs/home-yuukipodcast.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 29,
@@ -521,7 +553,8 @@
    "short": "歯科HP実験",
    "thumbs": {
     "ページ": "thumbs/ooba-dental-demo.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 30,
@@ -536,7 +569,8 @@
    "short": "PHPあんしん",
    "thumbs": {
     "ページ": "thumbs/php-anshin.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 31,
@@ -551,7 +585,8 @@
    "short": "近所ホットライン",
    "thumbs": {
     "ページ": "thumbs/minpaku-hotline.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 32,
@@ -566,7 +601,8 @@
    "short": "京都民泊規制",
    "thumbs": {
     "ページ": "thumbs/kyoto-minpaku.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 33,
@@ -581,7 +617,8 @@
    "short": "三行褒め日記",
    "thumbs": {
     "ページ": "thumbs/home-nikki.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 34,
@@ -596,7 +633,8 @@
    "short": "ガイド紹介",
    "thumbs": {
     "ページ": "thumbs/yuuki-guide-profile.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 35,
@@ -611,7 +649,8 @@
    "short": "Yomeru",
    "thumbs": {
     "ページ": "thumbs/yomeru.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 36,
@@ -626,7 +665,8 @@
    "short": "Bento Lab",
    "thumbs": {
     "ページ": "thumbs/bento-lab.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 37,
@@ -641,7 +681,8 @@
    "short": "ナギ",
    "thumbs": {
     "ページ": "thumbs/nagi.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 38,
@@ -656,7 +697,8 @@
    "short": "申請のミカタ",
    "thumbs": {
     "ページ": "thumbs/shinsei-no-mikata.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 39,
@@ -671,7 +713,8 @@
    "short": "Wi-Fi速さ",
    "thumbs": {
     "アプリ": "thumbs/wifi-hayasa.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 40,
@@ -686,7 +729,8 @@
    "short": "いまいる？",
    "thumbs": {
     "アプリ": "thumbs/imairu.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 41,
@@ -701,7 +745,8 @@
    "short": "ご飯会コンシェルジュ",
    "thumbs": {
     "アプリ": "thumbs/hides-table.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 42,
@@ -716,7 +761,8 @@
    "short": "面接ルーム",
    "thumbs": {
     "アプリ": "thumbs/mensetsu-room.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 43,
@@ -731,7 +777,8 @@
    "short": "Drip Zine",
    "thumbs": {
     "アプリ": "thumbs/drip-zine.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 44,
@@ -746,7 +793,8 @@
    "short": "やっとくボード",
    "thumbs": {
     "アプリ": "thumbs/yattoku-board.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 45,
@@ -761,7 +809,8 @@
    "short": "素人AIラジオ",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-shirouto-ai.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 46,
@@ -776,7 +825,8 @@
    "short": "体験ツアーラジオ",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-tourguide.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 47,
@@ -791,7 +841,8 @@
    "short": "みんらじ",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-minradi.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 48,
@@ -806,7 +857,8 @@
    "short": "アキバなう",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-akibanow.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 49,
@@ -821,7 +873,8 @@
    "short": "メンタルよわよわ",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-mental-yowayowa.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 50,
@@ -836,7 +889,8 @@
    "short": "イレギュラーコーヒー",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-irregular-coffee.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 51,
@@ -851,7 +905,8 @@
    "short": "厚木トーク",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-atsugi.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 52,
@@ -866,7 +921,8 @@
    "short": "オタクのざつだん",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-otaku-zatsudan.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 53,
@@ -881,7 +937,8 @@
    "short": "偏愛Channel",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-henkoi.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 54,
@@ -896,7 +953,8 @@
    "short": "愛の猫パンチ",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-nekopunch.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 55,
@@ -911,7 +969,8 @@
    "short": "北坂戸ラジオ",
    "thumbs": {
     "ロゴ": "thumbs/logo-cover-kitasakado.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 56,
@@ -928,7 +987,8 @@
    "short": "だんどりー",
    "thumbs": {
     "ロゴ": "thumbs/logo-dandori.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 57,
@@ -945,7 +1005,8 @@
    "short": "段家",
    "thumbs": {
     "ロゴ": "thumbs/logo-dandori-mascot.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 58,
@@ -962,7 +1023,8 @@
    "short": "そばマップ",
    "thumbs": {
     "ロゴ": "thumbs/logo-sobamap.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 59,
@@ -979,7 +1041,8 @@
    "short": "写真日記",
    "thumbs": {
     "ロゴ": "thumbs/logo-nikki.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 60,
@@ -994,7 +1057,8 @@
    "short": "Anime Ledger",
    "thumbs": {
     "ロゴ": "thumbs/logo-ledger.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 61,
@@ -1011,7 +1075,8 @@
    "short": "AIポートフォリオ",
    "thumbs": {
     "ロゴ": "thumbs/logo-ai-portfolio.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 62,
@@ -1028,7 +1093,8 @@
    "short": "Podcast文庫",
    "thumbs": {
     "ロゴ": "thumbs/logo-bunko.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 63,
@@ -1045,7 +1111,8 @@
    "short": "Podcast番組表",
    "thumbs": {
     "ロゴ": "thumbs/logo-program.webp"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 66,
@@ -1060,7 +1127,8 @@
    "short": "JLPT模試",
    "thumbs": {
     "ページ": "thumbs/jlpt-moshi.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 67,
@@ -1075,7 +1143,8 @@
    "short": "SAUNA MAP",
    "thumbs": {
     "ページ": "thumbs/sauna-map.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 68,
@@ -1090,7 +1159,8 @@
    "short": "Sobamap",
    "thumbs": {
     "ページ": "thumbs/sobamap.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 69,
@@ -1105,7 +1175,8 @@
    "short": "StayKey",
    "thumbs": {
     "ページ": "thumbs/staykey.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 70,
@@ -1120,7 +1191,8 @@
    "short": "Yoyoeigo提案",
    "thumbs": {
     "ページ": "thumbs/yoyoeigo-teian.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 71,
@@ -1135,7 +1207,8 @@
    "short": "MANGA DOJO提案",
    "thumbs": {
     "ページ": "thumbs/manga-dojo-teian.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 72,
@@ -1150,7 +1223,8 @@
    "short": "BluePlanet",
    "thumbs": {
     "ページ": "thumbs/blueplanet-dx.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 73,
@@ -1165,7 +1239,8 @@
    "short": "Eating Local",
    "thumbs": {
     "ページ": "thumbs/eating-local.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 74,
@@ -1180,7 +1255,8 @@
    "short": "Train Guide",
    "thumbs": {
     "ページ": "thumbs/tokyo-train-guide.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 75,
@@ -1195,7 +1271,8 @@
    "short": "住吉マップ",
    "thumbs": {
     "ページ": "thumbs/sumiyoshi-eats.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 76,
@@ -1210,7 +1287,8 @@
    "short": "穴場温泉16",
    "thumbs": {
     "ページ": "thumbs/onsen16.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 77,
@@ -1225,7 +1303,8 @@
    "short": "盆踊りキット",
    "thumbs": {
     "ページ": "thumbs/bonodori-kit.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 78,
@@ -1242,7 +1321,8 @@
    "short": "酒造ツアー提案",
    "thumbs": {
     "ページ": "thumbs/toaru-sakazou.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 79,
@@ -1257,7 +1337,8 @@
    "short": "宿泊のしおり",
    "thumbs": {
     "ページ": "thumbs/shukuhaku-shiori.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 80,
@@ -1274,7 +1355,8 @@
    "short": "AI Arena",
    "thumbs": {
     "アプリ": "thumbs/ai-arena.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 81,
@@ -1289,7 +1371,8 @@
    "short": "AI/SEO健診",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 82,
@@ -1306,7 +1389,8 @@
    "short": "利用量バー",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 83,
@@ -1323,7 +1407,8 @@
    "short": "ゾンビ掃除係",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 84,
@@ -1338,7 +1423,8 @@
    "short": "PJダッシュボード",
    "thumbs": {
     "アプリ": "thumbs/pj-dashboard.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 85,
@@ -1353,7 +1439,8 @@
    "short": "再生数ボード",
    "thumbs": {
     "アプリ": "thumbs/podcast-play-board.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 86,
@@ -1368,7 +1455,8 @@
    "short": "billing",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 87,
@@ -1383,7 +1471,8 @@
    "short": "うりあげ帳",
    "thumbs": {
     "アプリ": "thumbs/uriagecho.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 88,
@@ -1398,7 +1487,8 @@
    "short": "マネーDB",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 89,
@@ -1413,7 +1503,8 @@
    "short": "ジャケ屋",
    "thumbs": {
     "アプリ": "thumbs/jakeya.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 90,
@@ -1428,7 +1519,8 @@
    "short": "セトリメーカー",
    "thumbs": {
     "アプリ": "thumbs/setlist-maker.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 91,
@@ -1443,7 +1535,8 @@
    "short": "ヒトログ",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 92,
@@ -1458,7 +1551,8 @@
    "short": "ネタ帳",
    "thumbs": {
     "アプリ": "thumbs/netacho.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 93,
@@ -1473,7 +1567,8 @@
    "short": "ユウキの畑",
    "thumbs": {
     "アプリ": "thumbs/yuki-hatake.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 94,
@@ -1488,7 +1583,8 @@
    "short": "ユウキ学園",
    "thumbs": {
     "アプリ": "thumbs/yuki-gakuen.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 95,
@@ -1503,7 +1599,8 @@
    "short": "もったいないおばけ",
    "thumbs": {
     "アプリ": "thumbs/mottainai-obake.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 96,
@@ -1518,7 +1615,8 @@
    "short": "写真セレクタ",
    "thumbs": {
     "アプリ": "thumbs/tour-photo-selector.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 97,
@@ -1533,7 +1631,8 @@
    "short": "レッスン文庫",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 98,
@@ -1548,7 +1647,8 @@
    "short": "レッスン準備の箱",
    "thumbs": {
     "アプリ": "thumbs/lesson-prep-box.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 99,
@@ -1563,7 +1663,8 @@
    "short": "ぶつ切り検分台",
    "thumbs": {
     "アプリ": "thumbs/butsugiri-kenbun.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 100,
@@ -1578,7 +1679,8 @@
    "short": "callfix",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 101,
@@ -1593,7 +1695,8 @@
    "short": "解約屋",
    "thumbs": {
     "アプリ": "thumbs/kaiyakuya.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 102,
@@ -1608,7 +1711,8 @@
    "short": "提案屋",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 103,
@@ -1623,7 +1727,8 @@
    "short": "Quest Concierge",
    "thumbs": {
     "アプリ": "thumbs/quest-concierge.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 104,
@@ -1638,7 +1743,8 @@
    "short": "走った地図",
    "thumbs": {
     "アプリ": "thumbs/hashitta-chizu.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 105,
@@ -1653,7 +1759,8 @@
    "short": "民泊物件マップ",
    "thumbs": {
     "アプリ": "thumbs/minpaku-map-ota.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 106,
@@ -1668,7 +1775,8 @@
    "short": "ETF自動売買",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 107,
@@ -1683,7 +1791,8 @@
    "short": "明君 Meikun",
    "thumbs": {
     "アプリ": "thumbs/meikun.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 108,
@@ -1698,7 +1807,8 @@
    "short": "広告どっち？",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 109,
@@ -1715,7 +1825,8 @@
    "short": "声工房",
    "thumbs": {
     "アプリ": "thumbs/koeboko.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 110,
@@ -1732,7 +1843,8 @@
    "short": "似合う試着室",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 111,
@@ -1747,7 +1859,8 @@
    "short": "大人の体育",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 112,
@@ -1764,7 +1877,8 @@
    "short": "部屋の理想図鑑",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 113,
@@ -1781,7 +1895,8 @@
    "short": "神ショートカット",
    "thumbs": {
     "アプリ": "thumbs/shortcut-cheatsheet.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 114,
@@ -1799,7 +1914,8 @@
    "short": "レジュメ生成キット",
    "thumbs": {
     "アプリ": "thumbs/resume-kit.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 115,
@@ -1814,7 +1930,8 @@
    "short": "コメントレビュー",
    "thumbs": {
     "アプリ": "thumbs/comment-review.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 116,
@@ -1829,7 +1946,8 @@
    "short": "サ活いつなら？",
    "thumbs": {
     "アプリ": "thumbs/sakatsu-itsunara.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 117,
@@ -1847,7 +1965,8 @@
    "short": "Claude導入教材",
    "thumbs": {
     "アプリ": "thumbs/ooba-kyozai.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 118,
@@ -1862,7 +1981,8 @@
    "short": "リズムもちつき",
    "thumbs": {
     "アプリ": "thumbs/rhythm-mochitsuki.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 119,
@@ -1877,7 +1997,8 @@
    "short": "カタルタ",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 120,
@@ -1892,7 +2013,8 @@
    "short": "できる屋",
    "thumbs": {
     "アプリ": "thumbs/dekiruya.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 121,
@@ -1907,7 +2029,8 @@
    "short": "natural-japanese",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 122,
@@ -1922,7 +2045,8 @@
    "short": "秘書室",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 123,
@@ -1937,7 +2061,8 @@
    "short": "補助金ハンター",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 124,
@@ -1952,7 +2077,8 @@
    "short": "ツアーしおり生成",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 125,
@@ -1967,7 +2093,8 @@
    "short": "せばすちゃん",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 126,
@@ -1982,7 +2109,8 @@
    "short": "ポン出し編集",
    "thumbs": {
     "アプリ": "thumbs/pon-dashi.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 127,
@@ -1997,7 +2125,8 @@
    "short": "italkiコンシェルジュ",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 128,
@@ -2012,7 +2141,8 @@
    "short": "予約かぶり番",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 129,
@@ -2027,7 +2157,8 @@
    "short": "レビュー返信BOT",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 130,
@@ -2042,7 +2173,8 @@
    "short": "みまもりDB",
    "thumbs": {
     "アプリ": "thumbs/mimamori-dashboard.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 131,
@@ -2057,7 +2189,8 @@
    "short": "文字起こしDB",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 132,
@@ -2072,7 +2205,8 @@
    "short": "お便り番台",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 133,
@@ -2087,7 +2221,8 @@
    "short": "シイレウォッチ",
    "thumbs": {
     "アプリ": "thumbs/shiire-watch.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 134,
@@ -2102,7 +2237,8 @@
    "short": "Viator受理BOT",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 135,
@@ -2119,7 +2255,8 @@
    "short": "判断待ち通知",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 136,
@@ -2134,7 +2271,8 @@
    "short": "日報ラジオ",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 137,
@@ -2151,7 +2289,8 @@
    "short": "かべうち",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 138,
@@ -2166,7 +2305,8 @@
    "short": "しまっちゃうよおじさん",
    "thumbs": {
     "アプリ": ""
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 139,
@@ -2183,7 +2323,8 @@
    "short": "切り抜き動画BOT",
    "thumbs": {
     "アプリ": "thumbs/kirinuki-bot.jpg"
-   }
+   },
+   "date": "2026-11-20"
   },
   {
    "id": 142,
@@ -2200,7 +2341,8 @@
    "short": "食べメモ",
    "thumbs": {
     "アプリ": "thumbs/tabememo.jpg"
-   }
+   },
+   "date": "2026-11-30"
   },
   {
    "id": 143,
@@ -2218,7 +2360,8 @@
    "short": "JPN47",
    "thumbs": {
     "サイト": "thumbs/jpn47.jpg"
-   }
+   },
+   "date": "2026-12-02"
   },
   {
    "id": 144,
@@ -2235,7 +2378,8 @@
    "short": "俺すたぐらむ",
    "thumbs": {
     "サービス": "thumbs/orestagram.jpg"
-   }
+   },
+   "date": "2026-12-02"
   },
   {
    "id": 145,
@@ -2252,7 +2396,8 @@
    "short": "つあろぐ",
    "thumbs": {
     "ページ": "thumbs/tsuarogu.jpg"
-   }
+   },
+   "date": "2026-12-02"
   },
   {
    "id": 146,
@@ -2269,7 +2414,8 @@
    "short": "食べメモ ロゴ",
    "thumbs": {
     "ロゴ": "thumbs/tabememo-logo.jpg"
-   }
+   },
+   "date": "2026-12-02"
   },
   {
    "id": 147,
@@ -2286,7 +2432,8 @@
    "short": "Moonlightフォーク",
    "thumbs": {
     "アプリ": "thumbs/moonlight-fork.jpg"
-   }
+   },
+   "date": "2026-12-02"
   },
   {
    "id": 148,
@@ -2303,7 +2450,8 @@
    "short": "Thrift Map",
    "thumbs": {
     "ページ": "thumbs/thrift-map.jpg"
-   }
+   },
+   "date": "2026-12-02"
   }
  ]
 }

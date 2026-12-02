@@ -34,7 +34,7 @@
 <section id="contact" class="ct"><h2>お問い合わせ</h2><p class="cl">ロゴ1点から、ページ・アプリ画面まで相談できます。</p><button type="button" class="btn" id="pContact" aria-haspopup="dialog">仕事の相談をする</button><p class="cn" id="pNote"></p></section>
 <footer>AIポートフォリオ 試作 v2 ／ 作品データはサンプルです ／ <a href="board.html">見比べボードに戻る</a></footer>
 </div>
-<script>window.T={card:it=>`<li class="card"><span class="tl">${thumb(it)}</span>${link(it,esc(it.title),"t")}${tags(it)}</li>`};</script>
+<script>window.T={card:it=>`<li class="card"><span class="tl">${thumb(it)}</span>${link(it,esc(it.title),"t")}${tags(it)}${dateHtml(it)}</li>`};</script>
 <script src="app.js"></script>
 </body>
 </html>
