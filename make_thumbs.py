@@ -128,4 +128,4 @@ if __name__=="__main__":
     for it in d["items"]:
       if it["id"] in T and not it.get("thumb"):
         it["thumb"]=f"thumbs/app-{it['id']}.jpg"
-    open("data.json","w").write(json.dumps(d,ensure_ascii=False,indent=1))
+    fd,tmp=tempfile.mkstemp(dir=".",suffix=".json");os.write(fd,json.dumps(d,ensure_ascii=False,indent=1).encode());os.close(fd);os.replace(tmp,"data.json")
